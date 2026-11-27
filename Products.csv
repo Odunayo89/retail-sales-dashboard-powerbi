@@ -1,0 +1,11 @@
+ProductID,ProductName,Category,UnitCost
+P01,Wireless Mouse,Accessories,15.0
+P02,Mechanical Keyboard,Accessories,51.0
+P03,USB-C Hub,Accessories,27.0
+P04,27in Monitor,Displays,132.0
+P05,Laptop Stand,Accessories,21.0
+P06,Webcam HD,Peripherals,36.0
+P07,Noise-Cancelling Headset,Audio,78.0
+P08,Docking Station,Peripherals,90.0
+P09,Portable SSD 1TB,Storage,57.0
+P10,Office Chair,Furniture,144.0
